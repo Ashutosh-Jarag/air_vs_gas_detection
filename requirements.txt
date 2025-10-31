@@ -1,0 +1,18 @@
+# Core libraries
+numpy
+pandas
+scikit-learn
+joblib
+
+# Flask for frontend + API
+Flask
+
+# For CORS (if you connect from a separate frontend)
+flask-cors
+
+# For visualization or debug (optional)
+matplotlib
+seaborn
+
+ipykernel
+ipython
